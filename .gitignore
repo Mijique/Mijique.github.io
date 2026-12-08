@@ -1,0 +1,10 @@
+# Raw source photos and documents (not used by the site)
+Media/
+# Unused leftover image
+assets/img/top-coders.jpg
+# Local tooling
+.claude/
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amirul Haziq · Software Engineering Student · Full-Stack Web &amp; Data</title>
+  <meta name="description" content="Portfolio of Amirul Haziq, a final-year Software Engineering student at Universiti Pendidikan Sultan Idris (UPSI), Malaysia, with a foundation in full-stack web development and project experience in data science and machine learning. Seeking a data science, data analytics or machine learning internship from 15 February to 30 July 2027.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=37">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <div class="nav__inner container">
+      <a href="#contact" class="status-pill">
+        <span class="status-pill__dot" aria-hidden="true"></span>
+        Internship · 15 Feb – 30 Jul 2027
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="mailto:mijique13@gmail.com" class="btn btn--dark nav__cta">
+        Let's Talk
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+
+      <button class="nav__toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <a href="mailto:mijique13@gmail.com" class="btn btn--dark">Let's Talk</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__frame container">
+        <h1 class="hero__name" id="hero-title">
+          <span class="hero__name-outline">Amirul</span>
+          <span class="hero__name-solid">Haziq</span>
+        </h1>
+
+        <figure class="hero__portrait">
+          <img src="assets/img/portrait.png" alt="Portrait of Amirul Haziq" width="526" height="658"
+               onerror="this.closest('.hero__portrait').classList.add('is-placeholder'); this.remove();">
+          <!-- colour copy, revealed only around the cursor -->
+          <img class="hero__portrait-color" src="assets/img/portrait.png" alt="" aria-hidden="true" width="526" height="658"
+               onerror="this.remove();">
+          <div class="hero__placeholder" aria-hidden="true">
+            <svg viewBox="0 0 200 220"><circle cx="100" cy="78" r="44"/><path d="M14 220c6-54 42-86 86-86s80 32 86 86z"/></svg>
+            <span>Add portrait.png</span>
+          </div>
+        </figure>
+
+        <div class="hero__intro">
+          <p class="hero__meta">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            Based in Malaysia · <time id="local-time">--:--</time> MYT
+          </p>
+          <h2 class="hero__role">Software Engineering Student <span class="hero__focus">Full-Stack Web &amp; Data Science</span></h2>
+          <p class="hero__lede">Final-year student at UPSI with a foundation in full-stack web development and hands-on experience in data science and machine learning through elective courses and project work.</p>
+          <a href="#contact" class="btn btn--dark">
+            Let's collaborate
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+
+        <ul class="hero__socials" aria-label="Profiles">
+          <li><a class="chip" href="https://github.com/Mijique" target="_blank" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.5-4-2-6-2.5m12 5v-3.5a3 3 0 0 0-.9-2.4c3-.3 6.1-1.5 6.1-6.6a5.2 5.2 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.6s-1.1-.3-3.7 1.4a12.7 12.7 0 0 0-6.6 0C6.8 2.5 5.7 2.8 5.7 2.8a4.8 4.8 0 0 0-.1 3.6A5.2 5.2 0 0 0 4.2 10c0 5.1 3.1 6.3 6.1 6.6a3 3 0 0 0-.9 2.4V22"/></svg>
+            GitHub</a></li>
+          <li><a class="chip" href="https://www.linkedin.com/in/amirul-haziq123/" target="_blank" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
+            LinkedIn</a></li>
+          <li><a class="chip" href="mailto:mijique13@gmail.com">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            Email</a></li>
+          <li><a class="chip" href="#viewer" role="button" data-src="assets/docs/resume/resume.pdf?v=2" data-viewer="pdf" data-title="Amirul Haziq: Resume">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
+            Resume</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section container" id="projects" aria-labelledby="projects-title">
+      <header class="section__head reveal">
+        <h2 class="section__title" id="projects-title">Selected <span class="outline">Projects</span></h2>
+      </header>
+
+      <div class="pj-list">
+        <!-- 01 KebunKita -->
+        <div class="pj reveal">
+          <h3 class="pj__heading">
+            <button class="pj__trigger" id="pj-1-btn" aria-expanded="false" aria-controls="pj-1-panel">
+              <span class="pj__num">01</span>
+              <span class="pj__title">KebunKita</span>
+              <span class="pj__meta">Silver medal · DIGITEX 2026</span>
+              <span class="pj__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+            </button>
+          </h3>
+          <div class="pj__panel" id="pj-1-panel" role="region" aria-labelledby="pj-1-btn" inert>
+            <div class="pj__clip">
+              <article class="pj__card pj__card--media">
+                <div class="pj__media slider slider--light" aria-roledescription="carousel" aria-label="KebunKita images">
+                  <ul class="slider__track" tabindex="0">
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="1 of 4">
+                      <span class="slider__bg" style="background-image: url('assets/img/digitex-kebunkita.jpg')" aria-hidden="true"></span>
+                      <img src="assets/img/digitex-kebunkita.jpg" alt="Holding the DIGITEX silver medal for KebunKita with teammates at UTM" width="1600" height="1067" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="2 of 4">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/kebunkita/01.jpg')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/kebunkita/01.jpg" alt="KebunKita booth at DIGITEX with the app on an iPad, the pitch slides and the project poster" width="900" height="1600" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="3 of 4">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/kebunkita/02.jpg')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/kebunkita/02.jpg" alt="The KebunKita team with their lecturer in front of the DIGITEX screen" width="1200" height="1600" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="4 of 4">
+                      <span class="slider__bg" style="background-image: url('assets/docs/kebunkita/poster.jpg')" aria-hidden="true"></span>
+                      <img src="assets/docs/kebunkita/poster.jpg" alt="KebunKita DIGITEX 2026 project poster: context, concept, technology, goals, impact and commercialisation potential" width="1136" height="1600" loading="lazy" decoding="async">
+                    </li>
+                  </ul>
+                  <button class="slider__btn slider__btn--prev" type="button" aria-label="Previous image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+                  <button class="slider__btn slider__btn--next" type="button" aria-label="Next image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+                  <div class="slider__dots">
+                    <button class="slider__dot" type="button" aria-label="Show image 1" aria-current="true"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 2"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 3"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 4"></button>
+                  </div>
+                  <p class="slider__count" aria-live="polite"><span>1</span> / 4</p>
+                </div>
+                <div class="pj__body">
+                  <p class="project__tag">Silver medal · DIGITEX 2026</p>
+                  <h4>KebunKita</h4>
+                  <p>A community gardening app that helps neighbourhoods grow more of their own food. Residents plan planting together, trade surplus produce in a local marketplace and get crop-care tips, including AI-assisted plant disease detection. The goal is to rely less on imported food, cut food waste and make local food supplies more secure. Built by a small team, it won a silver medal at DIGITEX 2026.</p>
+                  <div class="role">
+                    <button class="role__toggle" type="button" aria-expanded="false" aria-controls="pj-1-role">
+                      <span class="role__label">My role</span>
+                      <span class="role__summary">Design, poster &amp; pitch</span>
+                      <span class="role__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+                    </button>
+                    <div class="role__panel" id="pj-1-role" inert>
+                      <div class="role__clip">
+                        <ul class="role__list">
+                          <li>Designed the app’s interface wireframes in Figma</li>
+                          <li>Made the project poster in Canva</li>
+                          <li>Pitched the project to the DIGITEX 2026 judges</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <ul class="tags" aria-label="Tools and proposed stack"><li>Figma</li><li>Canva</li><li>React + Vite</li><li>TensorFlow.js</li></ul>
+                  <div class="pj__links">
+                    <a class="pj-link" href="https://kebun-kita.vercel.app/" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Live site<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                    <a class="pj-link" href="https://youtu.be/IpuKaroTPUg" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>Video demo<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                    <a class="pj-link" href="#viewer" role="button" data-src="assets/docs/kebunkita/poster.jpg" data-viewer="image" data-title="KebunKita: Poster"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="m4 16 5-5 4 4 3-3 4 4"/><circle cx="15" cy="8" r="1.5"/></svg>Poster<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                    <a class="pj-link" href="#viewer" role="button" data-src="assets/docs/kebunkita/slides.pdf" data-viewer="pdf" data-title="KebunKita: Slides (BM)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v4M8 20h8"/></svg>Slides (BM)<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- 02 HargaIkan -->
+        <div class="pj reveal">
+          <h3 class="pj__heading">
+            <button class="pj__trigger" id="pj-2-btn" aria-expanded="false" aria-controls="pj-2-panel">
+              <span class="pj__num">02</span>
+              <span class="pj__title">HargaIkan</span>
+              <span class="pj__meta">Hackspire Lumina · Data &amp; ML</span>
+              <span class="pj__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+            </button>
+          </h3>
+          <div class="pj__panel" id="pj-2-panel" role="region" aria-labelledby="pj-2-btn" inert>
+            <div class="pj__clip">
+              <article class="pj__card pj__card--media">
+                <div class="pj__media slider slider--dark" aria-roledescription="carousel" aria-label="HargaIkan images">
+                  <ul class="slider__track" tabindex="0">
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="1 of 5">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/hargaikan/01.jpg')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/hargaikan/01.jpg" alt="HargaIkan home page: Know the price. Buy with confidence." width="1600" height="730" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="2 of 5">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/hargaikan/02.jpg')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/hargaikan/02.jpg" alt="HargaIkan fish finder, searching by Malay, English or scientific name" width="1600" height="734" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="3 of 5">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/hargaikan/03.jpg')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/hargaikan/03.jpg" alt="HargaIkan fish preferences form with budget and preferred market" width="1600" height="639" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="4 of 5">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/hargaikan/04.jpg')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/hargaikan/04.jpg" alt="HargaIkan travel cost calculator for car or public transport" width="1600" height="730" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="5 of 5">
+                      <span class="slider__bg" style="background-image: url('assets/img/hackspire-lumina.jpg')" aria-hidden="true"></span>
+                      <img src="assets/img/hackspire-lumina.jpg" alt="The HargaIkan team beside the Hackspire Lumina banner at UNITEN" width="1600" height="1200" loading="lazy" decoding="async">
+                    </li>
+                  </ul>
+                  <button class="slider__btn slider__btn--prev" type="button" aria-label="Previous image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+                  <button class="slider__btn slider__btn--next" type="button" aria-label="Next image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+                  <div class="slider__dots">
+                    <button class="slider__dot" type="button" aria-label="Show image 1" aria-current="true"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 2"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 3"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 4"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 5"></button>
+                  </div>
+                  <p class="slider__count" aria-live="polite"><span>1</span> / 5</p>
+                </div>
+                <div class="pj__body">
+                  <p class="project__tag">Hackspire Lumina · Data &amp; ML</p>
+                  <h4>HargaIkan</h4>
+                  <p>A bilingual (English and Malay) web app that shows shoppers the real cost of buying fish. A market with cheaper fish can cost more overall once you add the fuel, travel time, tolls and parking it takes to get there, so HargaIkan compares the fish price and the trip cost side by side. Shoppers can also check how fish prices are trending across markets before deciding where to buy. The price check runs on a machine learning model trained on past market prices. Built as a team for the Hackspire Lumina hackathon.</p>
+                  <div class="role">
+                    <button class="role__toggle" type="button" aria-expanded="false" aria-controls="pj-2-role">
+                      <span class="role__label">My role</span>
+                      <span class="role__summary">Model training, demo &amp; slides</span>
+                      <span class="role__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+                    </button>
+                    <div class="role__panel" id="pj-2-role" inert>
+                      <div class="role__clip">
+                        <ul class="role__list">
+                          <li>Trained the Random Forest machine learning model on historical fish prices in Google Colab</li>
+                          <li>Produced the demo video</li>
+                          <li>Prepared the presentation slides</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <ul class="tags" aria-label="Tools"><li>Random Forest</li><li>Google Colab</li><li>Excel</li><li>Canva</li><li>Keynote</li><li>CapCut</li></ul>
+                  <div class="pj__links">
+                    <a class="pj-link" href="https://hargaikan.hargaikan.workers.dev/" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Live site<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                    <a class="pj-link" href="https://youtu.be/xFpks5bW_z8" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>Video demo<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                    <a class="pj-link" href="#viewer" role="button" data-src="assets/docs/hargaikan/slides.pdf?v=1" data-viewer="pdf" data-title="HargaIkan: Slides"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v4M8 20h8"/></svg>Slides<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- 03 Student Feedback Analytics -->
+        <div class="pj reveal">
+          <h3 class="pj__heading">
+            <button class="pj__trigger" id="pj-3-btn" aria-expanded="false" aria-controls="pj-3-panel">
+              <span class="pj__num">03</span>
+              <span class="pj__title">Student Feedback Analytics</span>
+              <span class="pj__meta">Sentiment analysis · Power BI</span>
+              <span class="pj__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+            </button>
+          </h3>
+          <div class="pj__panel" id="pj-3-panel" role="region" aria-labelledby="pj-3-btn" inert>
+            <div class="pj__clip">
+              <article class="pj__card pj__card--media">
+                <div class="pj__media slider slider--light" aria-roledescription="carousel" aria-label="Student Feedback Analytics images">
+                  <ul class="slider__track" tabindex="0">
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="1 of 2">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/feedback/01.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/feedback/01.png" alt="Pre SULAM Power BI dashboard: sentiment split, theme scores for teamwork, business skills and community engagement, word cloud and actionable feedback" width="1303" height="739" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="2 of 2">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/feedback/02.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/feedback/02.png" alt="Post SULAM Power BI dashboard: sentiment split, theme scores, top words, suggestions and average experience rating by group" width="1296" height="738" loading="lazy" decoding="async">
+                    </li>
+                  </ul>
+                  <button class="slider__btn slider__btn--prev" type="button" aria-label="Previous image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+                  <button class="slider__btn slider__btn--next" type="button" aria-label="Next image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+                  <div class="slider__dots">
+                    <button class="slider__dot" type="button" aria-label="Show image 1" aria-current="true"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 2"></button>
+                  </div>
+                  <p class="slider__count" aria-live="polite"><span>1</span> / 2</p>
+                </div>
+                <div class="pj__body">
+                  <p class="project__tag">Sentiment analysis · Power BI</p>
+                  <h4>Student Feedback Analytics</h4>
+                  <p>A university data science project that turns students’ written feedback into clear insights for lecturers. As a team, we cleaned the comments, sorted each one as positive, neutral or negative (sentiment analysis), picked out the words and themes that came up most, and presented the results in interactive Power BI dashboards. The highlight compares students’ views before and after a SULAM (Service-Learning Malaysia: University for Society) community project: feedback became more positive afterwards, and teamwork was the strongest theme throughout.</p>
+                  <div class="role">
+                    <button class="role__toggle" type="button" aria-expanded="false" aria-controls="pj-3-role">
+                      <span class="role__label">My role</span>
+                      <span class="role__summary">Data cleaning, dashboards &amp; report</span>
+                      <span class="role__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+                    </button>
+                    <div class="role__panel" id="pj-3-role" inert>
+                      <div class="role__clip">
+                        <ul class="role__list">
+                          <li>Cleaned and prepared the feedback data in Orange</li>
+                          <li>Built the data visualisations in Power BI</li>
+                          <li>Co-authored the analysis report</li>
+                          <li>Helped prepare the final presentation</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <ul class="tags" aria-label="Tools and methods"><li>Orange</li><li>Power BI</li><li>Google Colab</li><li>Sentiment analysis</li><li>Text mining</li></ul>
+                  <div class="pj__links">
+                    <a class="pj-link" href="#viewer" role="button" data-src="assets/docs/feedback/report.pdf?v=2" data-viewer="pdf" data-title="Student Feedback Analytics: Report"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Report<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- 04 Pack n Roll -->
+        <div class="pj reveal">
+          <h3 class="pj__heading">
+            <button class="pj__trigger" id="pj-4-btn" aria-expanded="false" aria-controls="pj-4-panel">
+              <span class="pj__num">04</span>
+              <span class="pj__title">Pack n Roll</span>
+              <span class="pj__meta">iOS prototype · Swift</span>
+              <span class="pj__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+            </button>
+          </h3>
+          <div class="pj__panel" id="pj-4-panel" role="region" aria-labelledby="pj-4-btn" inert>
+            <div class="pj__clip">
+              <article class="pj__card pj__card--media">
+                <div class="pj__media slider slider--dark" aria-roledescription="carousel" aria-label="Pack n Roll images">
+                  <ul class="slider__track" tabindex="0">
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="1 of 4">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/packnroll/01.jpg')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/packnroll/01.jpg" alt="Pack n Roll home screen with the active trip, itinerary and trip tools" width="930" height="514" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="2 of 4">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/packnroll/02.jpg')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/packnroll/02.jpg" alt="Pack n Roll travellers screen listing the trip organiser and members" width="919" height="501" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="3 of 4">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/packnroll/03.jpg')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/packnroll/03.jpg" alt="Pack n Roll bill payment history with split expenses" width="920" height="499" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="4 of 4">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/packnroll/04.jpg')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/packnroll/04.jpg" alt="Pack n Roll trip expenses page with a spending breakdown chart" width="906" height="508" loading="lazy" decoding="async">
+                    </li>
+                  </ul>
+                  <button class="slider__btn slider__btn--prev" type="button" aria-label="Previous image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+                  <button class="slider__btn slider__btn--next" type="button" aria-label="Next image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+                  <div class="slider__dots">
+                    <button class="slider__dot" type="button" aria-label="Show image 1" aria-current="true"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 2"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 3"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 4"></button>
+                  </div>
+                  <p class="slider__count" aria-live="polite"><span>1</span> / 4</p>
+                </div>
+                <div class="pj__body">
+                  <p class="project__tag">iOS prototype · Swift</p>
+                  <h4>Pack n Roll</h4>
+                  <p>An iPhone app for planning trips together. Friends build a shared day-by-day itinerary, track the trip budget, keep travel documents, checklists and receipts in one place, and split expenses equally or by custom amounts. Built as a team project.</p>
+                  <div class="role">
+                    <button class="role__toggle" type="button" aria-expanded="false" aria-controls="pj-4-role">
+                      <span class="role__label">My role</span>
+                      <span class="role__summary">Wireframes, prototype &amp; app development</span>
+                      <span class="role__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+                    </button>
+                    <div class="role__panel" id="pj-4-role" inert>
+                      <div class="role__clip">
+                        <ul class="role__list">
+                          <li>Brainstormed the wireframes in Apple Freeform</li>
+                          <li>Designed the interactive prototype in Keynote</li>
+                          <li>Developed the app in Xcode with Swift</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <ul class="tags" aria-label="Tools"><li>Swift</li><li>Xcode</li><li>Apple Freeform</li><li>Keynote</li><li>Reality Composer</li><li>iMovie</li></ul>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- 05 Peak Archive -->
+        <div class="pj reveal">
+          <h3 class="pj__heading">
+            <button class="pj__trigger" id="pj-5-btn" aria-expanded="false" aria-controls="pj-5-panel">
+              <span class="pj__num">05</span>
+              <span class="pj__title">Peak Archive</span>
+              <span class="pj__meta">SRS &amp; SDD · System design</span>
+              <span class="pj__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+            </button>
+          </h3>
+          <div class="pj__panel" id="pj-5-panel" role="region" aria-labelledby="pj-5-btn" inert>
+            <div class="pj__clip">
+              <article class="pj__card pj__card--media">
+                <div class="pj__media pj__media--tabs xp">
+                  <div class="xp__tabs" role="tablist" aria-label="Peak Archive documents">
+                    <button class="xp__tab" type="button" role="tab" id="pj-5-tab-1" aria-controls="pj-5-gal-1" aria-selected="true" tabindex="0" style="--z: 19"><span class="xp__tab-num">01</span><span class="xp__tab-label">SRS</span></button>
+                    <button class="xp__tab" type="button" role="tab" id="pj-5-tab-2" aria-controls="pj-5-gal-2" aria-selected="false" tabindex="-1" style="--z: 18"><span class="xp__tab-num">02</span><span class="xp__tab-label">SDD</span></button>
+                  </div>
+                  <div class="xp__body">
+                <div class="pj__gallery slider slider--light" role="tabpanel" id="pj-5-gal-1" aria-labelledby="pj-5-tab-1" aria-roledescription="carousel" aria-label="Peak Archive Software Requirement Specification (SRS) images">
+                  <ul class="slider__track" tabindex="0">
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="1 of 8">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/peakarchive/srs-02.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/peakarchive/srs-02.png" alt="SRS: Login screen flow leading to the student, supervisor and coordinator dashboards" width="1382" height="736" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="2 of 8">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/peakarchive/srs-03.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/peakarchive/srs-03.png" alt="SRS: Annotated home page and login screen" width="1457" height="740" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="3 of 8">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/peakarchive/srs-04.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/peakarchive/srs-04.png" alt="SRS: Annotated student dashboard with submitted projects and view history" width="1382" height="597" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="4 of 8">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/peakarchive/srs-05.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/peakarchive/srs-05.png" alt="SRS: Annotated supervisor dashboard for approving projects and tracking assigned students" width="1295" height="510" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="5 of 8">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/peakarchive/srs-06.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/peakarchive/srs-06.png" alt="SRS: Annotated coordinator dashboard with reports, calendar and activity history" width="1402" height="567" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="6 of 8">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/peakarchive/srs-07.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/peakarchive/srs-07.png" alt="SRS: Browse by category screen flow: home page, filter search and browse project screens" width="1302" height="517" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="7 of 8">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/peakarchive/srs-08.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/peakarchive/srs-08.png" alt="SRS: Submit project screen flow, from filling in details to a successful upload" width="1127" height="712" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="8 of 8">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/peakarchive/srs-09.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/peakarchive/srs-09.png" alt="SRS: Annotated submit project page and file picker" width="1432" height="737" loading="lazy" decoding="async">
+                    </li>
+                  </ul>
+                  <button class="slider__btn slider__btn--prev" type="button" aria-label="Previous image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+                  <button class="slider__btn slider__btn--next" type="button" aria-label="Next image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+                  <div class="slider__dots">
+                    <button class="slider__dot" type="button" aria-label="Show image 1" aria-current="true"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 2"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 3"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 4"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 5"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 6"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 7"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 8"></button>
+                  </div>
+                  <p class="slider__count" aria-live="polite"><span>1</span> / 8</p>
+                </div>
+                <div class="pj__gallery slider slider--light" role="tabpanel" id="pj-5-gal-2" aria-labelledby="pj-5-tab-2" hidden aria-roledescription="carousel" aria-label="Peak Archive Software Design Document (SDD) images">
+                  <ul class="slider__track" tabindex="0">
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="1 of 7">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/peakarchive/sdd-02.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/peakarchive/sdd-02.png" alt="SDD: Architecture view: presentation, business and data layers on a desktop device with a database server" width="1087" height="762" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="2 of 7">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/peakarchive/sdd-03.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/peakarchive/sdd-03.png" alt="SDD: Component-based architecture view across the presentation, business logic and data access layers" width="1062" height="810" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="3 of 7">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/peakarchive/sdd-04.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/peakarchive/sdd-04.png" alt="SDD: Detailed design of the login flow through each layer to the MySQL database" width="1062" height="811" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="4 of 7">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/peakarchive/sdd-05.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/peakarchive/sdd-05.png" alt="SDD: Detailed design of browsing projects by category" width="1015" height="696" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="5 of 7">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/peakarchive/sdd-06.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/peakarchive/sdd-06.png" alt="SDD: Detailed design of managing projects: submit, approve, reject, delete, edit, view, rate and comment" width="1062" height="717" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="6 of 7">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/peakarchive/sdd-07.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/peakarchive/sdd-07.png" alt="SDD: Detailed design of managing user accounts: add, edit, delete and assign supervisor" width="1027" height="755" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="7 of 7">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/peakarchive/sdd-08.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/peakarchive/sdd-08.png" alt="SDD: Detailed design of managing complaints: send, respond and view" width="1087" height="755" loading="lazy" decoding="async">
+                    </li>
+                  </ul>
+                  <button class="slider__btn slider__btn--prev" type="button" aria-label="Previous image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+                  <button class="slider__btn slider__btn--next" type="button" aria-label="Next image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+                  <div class="slider__dots">
+                    <button class="slider__dot" type="button" aria-label="Show image 1" aria-current="true"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 2"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 3"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 4"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 5"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 6"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 7"></button>
+                  </div>
+                  <p class="slider__count" aria-live="polite"><span>1</span> / 7</p>
+                </div>
+                  </div>
+                </div>
+                <div class="pj__body">
+                  <p class="project__tag">SRS &amp; SDD · System design</p>
+                  <h4>Peak Archive</h4>
+                  <p>A final-year project (FYP) archive for the faculty. Students search past projects by field, title or supervisor and submit their own reports, supervisors approve projects and give feedback, and coordinators track progress. As a team, we planned the system in two formal documents: a Software Requirement Specification (SRS), which sets out what the system must do, and a Software Design Document (SDD), which explains how it is built, following the IEEE 1016 standard.</p>
+                  <div class="role">
+                    <button class="role__toggle" type="button" aria-expanded="false" aria-controls="pj-5-role">
+                      <span class="role__label">My role</span>
+                      <span class="role__summary">Requirements, diagrams &amp; UI design</span>
+                      <span class="role__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+                    </button>
+                    <div class="role__panel" id="pj-5-role" inert>
+                      <div class="role__clip">
+                        <ul class="role__list">
+                          <li>Co-authored the Software Requirement Specification (SRS)</li>
+                          <li>Co-authored the Software Design Document (SDD)</li>
+                          <li>Drew the use case and activity diagrams in UML (Unified Modeling Language)</li>
+                          <li>Designed the user interface screens in Figma</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <ul class="tags" aria-label="Tools and methods"><li>Figma</li><li>draw.io</li><li>UML diagrams</li><li>SRS &amp; SDD documents</li><li>Google Docs</li></ul>
+                  <div class="pj__links">
+                    <a class="pj-link" href="#viewer" role="button" data-src="assets/docs/peakarchive/srs.pdf?v=2" data-viewer="pdf" data-title="Peak Archive: SRS document"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>SRS document<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                    <a class="pj-link" href="#viewer" role="button" data-src="assets/docs/peakarchive/sdd.pdf?v=2" data-viewer="pdf" data-title="Peak Archive: SDD document"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>SDD document<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- 06 Ringo Kingdom -->
+        <div class="pj reveal">
+          <h3 class="pj__heading">
+            <button class="pj__trigger" id="pj-6-btn" aria-expanded="false" aria-controls="pj-6-panel">
+              <span class="pj__num">06</span>
+              <span class="pj__title">Ringo Kingdom</span>
+              <span class="pj__meta">Roblox · Educational game</span>
+              <span class="pj__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+            </button>
+          </h3>
+          <div class="pj__panel" id="pj-6-panel" role="region" aria-labelledby="pj-6-btn" inert>
+            <div class="pj__clip">
+              <article class="pj__card pj__card--media">
+                <div class="pj__media slider slider--light" aria-roledescription="carousel" aria-label="Ringo Kingdom images">
+                  <ul class="slider__track" tabindex="0">
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="1 of 3">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/ringokingdom/01.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/ringokingdom/01.png" alt="Ringo Kingdom: Quest for the Ancient Scripts title artwork on the SRS cover" width="817" height="482" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="2 of 3">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/ringokingdom/02.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/ringokingdom/02.png" alt="In-game view of the player on a stone path between torii gates, with the quest list and inventory bar" width="811" height="617" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="3 of 3">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/ringokingdom/03.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/ringokingdom/03.png" alt="Overview shots of the open-world islands: cherry blossom hills, a forest village and the boss gate" width="812" height="735" loading="lazy" decoding="async">
+                    </li>
+                  </ul>
+                  <button class="slider__btn slider__btn--prev" type="button" aria-label="Previous image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+                  <button class="slider__btn slider__btn--next" type="button" aria-label="Next image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+                  <div class="slider__dots">
+                    <button class="slider__dot" type="button" aria-label="Show image 1" aria-current="true"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 2"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 3"></button>
+                  </div>
+                  <p class="slider__count" aria-live="polite"><span>1</span> / 3</p>
+                </div>
+                <div class="pj__body">
+                  <p class="project__tag">Roblox · Educational game</p>
+                  <h4>Ringo Kingdom</h4>
+                  <p>An open-world Roblox game that teaches university students basic Japanese. Players explore Japanese-themed islands, complete language mini-games and quizzes to collect ancient script fragments, then unlock the gate to a final boss. Built as a team project for DEP3043 Design in Courseware Development and planned in a Software Requirement Specification (SRS).</p>
+                  <div class="role">
+                    <button class="role__toggle" type="button" aria-expanded="false" aria-controls="pj-6-role">
+                      <span class="role__label">My role</span>
+                      <span class="role__summary">Gameplay design, testing &amp; report</span>
+                      <span class="role__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+                    </button>
+                    <div class="role__panel" id="pj-6-role" inert>
+                      <div class="role__clip">
+                        <ul class="role__list">
+                          <li>Designed gameplay mechanics for the quests and mini-games</li>
+                          <li>Tested the game to check that quests, mini-games and level progression worked as intended</li>
+                          <li>Helped write the Software Requirement Specification (SRS)</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <ul class="tags" aria-label="Tools and methods"><li>Roblox Studio</li><li>Game-based learning</li><li>Game testing</li><li>Google Docs</li><li>Japanese (Hiragana)</li></ul>
+                  <div class="pj__links">
+                    <a class="pj-link" href="#viewer" role="button" data-src="assets/docs/ringokingdom/srs.pdf?v=1" data-viewer="pdf" data-title="Ringo Kingdom: SRS document"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>SRS document<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- 07 BarberDesk -->
+        <div class="pj reveal">
+          <h3 class="pj__heading">
+            <button class="pj__trigger" id="pj-7-btn" aria-expanded="false" aria-controls="pj-7-panel">
+              <span class="pj__num">07</span>
+              <span class="pj__title">BarberDesk</span>
+              <span class="pj__meta">Booking web app · Database</span>
+              <span class="pj__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+            </button>
+          </h3>
+          <div class="pj__panel" id="pj-7-panel" role="region" aria-labelledby="pj-7-btn" inert>
+            <div class="pj__clip">
+              <article class="pj__card pj__card--media">
+                <div class="pj__media slider slider--light" aria-roledescription="carousel" aria-label="BarberDesk images">
+                  <ul class="slider__track" tabindex="0">
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="1 of 9">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/barberdesk/01.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/barberdesk/01.png" alt="BarberDesk Customer home page with the hero banner and the about section" width="821" height="712" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="2 of 9">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/barberdesk/02.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/barberdesk/02.png" alt="BarberDesk Home page testimonials, service price list and footer rating form" width="812" height="707" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="3 of 9">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/barberdesk/03.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/barberdesk/03.png" alt="BarberDesk About page" width="817" height="581" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="4 of 9">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/barberdesk/04.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/barberdesk/04.png" alt="BarberDesk Services page listing haircuts and treatments with prices" width="812" height="672" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="5 of 9">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/barberdesk/05.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/barberdesk/05.png" alt="BarberDesk Booking page with the appointment form and the booked list with status" width="821" height="697" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="6 of 9">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/barberdesk/06.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/barberdesk/06.png" alt="BarberDesk Admin login page and dashboard with earnings and revenue charts" width="812" height="717" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="7 of 9">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/barberdesk/07.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/barberdesk/07.png" alt="BarberDesk Admin bookings list and services management with edit and delete actions" width="810" height="722" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="8 of 9">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/barberdesk/08.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/barberdesk/08.png" alt="BarberDesk Admin feedback page with customer ratings" width="817" height="437" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="9 of 9">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/barberdesk/09.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/barberdesk/09.png" alt="BarberDesk Admin logout menu and confirmation dialog" width="817" height="642" loading="lazy" decoding="async">
+                    </li>
+                  </ul>
+                  <button class="slider__btn slider__btn--prev" type="button" aria-label="Previous image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+                  <button class="slider__btn slider__btn--next" type="button" aria-label="Next image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+                  <div class="slider__dots">
+                    <button class="slider__dot" type="button" aria-label="Show image 1" aria-current="true"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 2"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 3"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 4"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 5"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 6"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 7"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 8"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 9"></button>
+                  </div>
+                  <p class="slider__count" aria-live="polite"><span>1</span> / 9</p>
+                </div>
+                <div class="pj__body">
+                  <p class="project__tag">Booking web app · Database</p>
+                  <h4>BarberDesk</h4>
+                  <p>An online booking system for a barber shop on the UPSI campus that had no online presence. Customers check whether the shop is open, view services and prices, book an appointment and leave a rating, while the barber manages bookings, services and feedback from an admin dashboard. Built by a five-person team for DTD3033 Database Driven Web Development and tested with users for feedback.</p>
+                  <div class="role">
+                    <button class="role__toggle" type="button" aria-expanded="false" aria-controls="pj-7-role">
+                      <span class="role__label">My role</span>
+                      <span class="role__summary">Services page, testing &amp; report</span>
+                      <span class="role__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+                    </button>
+                    <div class="role__panel" id="pj-7-role" inert>
+                      <div class="role__clip">
+                        <ul class="role__list">
+                          <li>Built the Services page, which lists haircuts and treatments with prices</li>
+                          <li>Tested the website and gathered feedback from users</li>
+                          <li>Helped write the project report</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <ul class="tags" aria-label="Tools"><li>Laravel</li><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>Bootstrap</li><li>Git &amp; GitHub</li></ul>
+                  <div class="pj__links">
+                    <a class="pj-link" href="#viewer" role="button" data-src="assets/docs/barberdesk/report.pdf?v=1" data-viewer="pdf" data-title="BarberDesk: Report"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Report<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                    <a class="pj-link" href="#viewer" role="button" data-src="assets/docs/barberdesk/slides.pdf?v=1" data-viewer="pdf" data-title="BarberDesk: Slides"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v4M8 20h8"/></svg>Slides<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- 08 E-Waris -->
+        <div class="pj reveal">
+          <h3 class="pj__heading">
+            <button class="pj__trigger" id="pj-8-btn" aria-expanded="false" aria-controls="pj-8-panel">
+              <span class="pj__num">08</span>
+              <span class="pj__title">E-Waris</span>
+              <span class="pj__meta">HCI · UX redesign</span>
+              <span class="pj__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+            </button>
+          </h3>
+          <div class="pj__panel" id="pj-8-panel" role="region" aria-labelledby="pj-8-btn" inert>
+            <div class="pj__clip">
+              <article class="pj__card pj__card--media">
+                <div class="pj__media slider slider--light" aria-roledescription="carousel" aria-label="E-Waris images">
+                  <ul class="slider__track" tabindex="0">
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="1 of 6">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/ewaris/01.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/ewaris/01.png" alt="E-Waris: DMG3033 Human Computer Interaction report cover for the E-Waris Guardian Portal prototype" width="812" height="472" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="2 of 6">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/ewaris/02.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/ewaris/02.png" alt="E-Waris: Original UPSI Guardian Portal with discoverability and feedback problems (personal details hidden)" width="817" height="656" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="3 of 6">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/ewaris/03.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/ewaris/03.png" alt="E-Waris: Affordance problem: grey Login and Save Password buttons that look disabled (username hidden)" width="817" height="447" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="4 of 6">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/ewaris/04.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/ewaris/04.png" alt="E-Waris: Redesigned homepage with a sidebar, summary cards and guardian and student details (personal details hidden)" width="817" height="392" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="5 of 6">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/ewaris/05.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/ewaris/05.png" alt="E-Waris: Redesigned exam results page with the cumulative CGPA and results by semester" width="812" height="417" loading="lazy" decoding="async">
+                    </li>
+                    <li class="slider__slide" aria-roledescription="slide" aria-label="6 of 6">
+                      <span class="slider__bg" style="background-image: url('assets/img/projects/ewaris/06.png')" aria-hidden="true"></span>
+                      <img src="assets/img/projects/ewaris/06.png" alt="E-Waris: Redesigned change password page with a confirmation pop-up" width="817" height="727" loading="lazy" decoding="async">
+                    </li>
+                  </ul>
+                  <button class="slider__btn slider__btn--prev" type="button" aria-label="Previous image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+                  <button class="slider__btn slider__btn--next" type="button" aria-label="Next image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+                  <div class="slider__dots">
+                    <button class="slider__dot" type="button" aria-label="Show image 1" aria-current="true"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 2"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 3"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 4"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 5"></button>
+                    <button class="slider__dot" type="button" aria-label="Show image 6"></button>
+                  </div>
+                  <p class="slider__count" aria-live="polite"><span>1</span> / 6</p>
+                </div>
+                <div class="pj__body">
+                  <p class="project__tag">HCI · UX redesign</p>
+                  <h4>E-Waris</h4>
+                  <p>A redesign of UPSI’s E-Waris Guardian Portal, where parents check their child’s exam results, academic advisor and student details. We reviewed the existing portal against Norman’s design principles, a widely used set of usability guidelines, rebuilt it as a medium-fidelity prototype (a detailed mock-up of the new design), then tested it with users through a Google Forms survey. Team project for DMG3033 Human Computer Interaction (HCI).</p>
+                  <div class="role">
+                    <button class="role__toggle" type="button" aria-expanded="false" aria-controls="pj-8-role">
+                      <span class="role__label">My role</span>
+                      <span class="role__summary">Usability review, UI design &amp; report</span>
+                      <span class="role__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+                    </button>
+                    <div class="role__panel" id="pj-8-role" inert>
+                      <div class="role__clip">
+                        <ul class="role__list">
+                          <li>Identified usability problems in the original portal</li>
+                          <li>Helped design the new interface in Figma</li>
+                          <li>Helped write the report and prepare the presentation</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <ul class="tags" aria-label="Tools and methods"><li>Figma</li><li>Google Forms</li><li>Canva</li><li>Usability testing</li><li>Norman’s principles</li></ul>
+                  <div class="pj__links">
+                    <a class="pj-link" href="#viewer" role="button" data-src="assets/docs/ewaris/slides.pdf?v=1" data-viewer="pdf" data-title="E-Waris: Slides"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v4M8 20h8"/></svg>Slides<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="pj-more" aria-hidden="true">Scroll for more projects <svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></p>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section container" id="experience" aria-labelledby="exp-title">
+      <header class="section__head reveal">
+        <h2 class="section__title" id="exp-title">Experience <span class="outline">&amp; Involvement</span></h2>
+        <p class="section__lede">Bootcamps, competitions and events outside the classroom.</p>
+      </header>
+
+      <ul class="xc" aria-label="Experiences">
+          <li class="xc__item reveal">
+            <button class="xc__card" type="button" aria-haspopup="dialog" data-photos="[[&quot;assets/img/experience/swift/01.jpg&quot;, 1600, 900, &quot;Group photo of Swift Bootcamp participants&quot;], [&quot;assets/img/experience/swift/02.jpg&quot;, 1200, 1600, &quot;Day 2 schedule: iOS App Ideation and Prototyping&quot;], [&quot;assets/img/experience/swift/03.jpg&quot;, 1200, 1600, &quot;Standing at the STDC and Apple Consultants Network sign&quot;], [&quot;assets/img/experience/swift/04.jpg&quot;, 1600, 900, &quot;Participants working on MacBooks during a session&quot;], [&quot;assets/img/experience/swift/05.jpg&quot;, 1600, 1200, &quot;Swift quiz on struct initialisation&quot;], [&quot;assets/img/experience/swift/06.jpg&quot;, 1600, 1200, &quot;Team presenting app ideas on iPads&quot;], [&quot;assets/img/experience/swift/07.jpg&quot;, 1200, 1600, &quot;Session slide on colour psychology in branding&quot;], [&quot;assets/img/experience/swift/08.jpg&quot;, 1600, 1200, &quot;Group photo with facilitators&quot;], [&quot;assets/img/experience/swift/09.jpg&quot;, 1600, 900, &quot;Showing app prototypes on iPads&quot;], [&quot;assets/img/experience/swift/10.jpg&quot;, 1600, 1200, &quot;Testing an app on iPhone at the workstation&quot;], [&quot;assets/img/experience/swift/11.jpg&quot;, 1200, 1600, &quot;Photo with a facilitator at the bootcamp&quot;]]">
+              <img src="assets/img/experience/swift/02.jpg" alt="" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="xc__num">01</span>
+              <span class="xc__count" aria-label="11 photos"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="8.5" cy="9.5" r="1.6"/><path d="m21 16-5-5-9 9"/></svg><span aria-hidden="true">11</span></span>
+              <span class="xc__in">
+                <span class="xc__kind">Bootcamp<time>Jul 2026</time></span>
+                <span class="xc__title">Swift Bootcamp</span>
+                <span class="xc__go">View moments <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </span>
+            </button>
+            <div class="xc__detail" hidden>
+              <p class="xc__d-kind">Bootcamp · Participant · Jul 2026</p>
+              <h3 class="xc__d-title">iOS App Development Bootcamp (Swift)</h3>
+              <p class="xc__d-org">STDC × Apple Consultants Network</p>
+              <p class="xc__d-text">Multi-day bootcamp on building iOS apps with Swift, from language basics to app ideation and prototyping, ending with app pitches on iPad. Followed by the App Development with Swift Associate certification (Aug 2026).</p>
+            </div>
+          </li>
+          <li class="xc__item reveal">
+            <button class="xc__card" type="button" aria-haspopup="dialog" data-photos="[[&quot;assets/img/experience/selangor/01.jpg&quot;, 1600, 900, &quot;Participants at the Selangor Education Summit booth&quot;], [&quot;assets/img/experience/selangor/02.jpg&quot;, 1600, 1200, &quot;Xcode project with an iPhone simulator during the challenge&quot;], [&quot;assets/img/experience/selangor/03.jpg&quot;, 1200, 1600, &quot;Group photo at the Kerajaan Negeri Selangor stage&quot;], [&quot;assets/img/experience/selangor/04.jpg&quot;, 1600, 1200, &quot;Challenge brief: slot recommendation task&quot;], [&quot;assets/img/experience/selangor/05.jpg&quot;, 1200, 1600, &quot;Judges reviewing the team’s app at the desk&quot;], [&quot;assets/img/experience/selangor/06.jpg&quot;, 1600, 1200, &quot;Team at the competition workstation&quot;], [&quot;assets/img/experience/selangor/07.jpg&quot;, 1200, 1600, &quot;Standing at the STDC Apple Competition arch&quot;]]">
+              <img src="assets/img/experience/selangor/07.jpg" alt="" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="xc__num">02</span>
+              <span class="xc__count" aria-label="7 photos"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="8.5" cy="9.5" r="1.6"/><path d="m21 16-5-5-9 9"/></svg><span aria-hidden="true">7</span></span>
+              <span class="xc__in">
+                <span class="xc__kind">Competition<time>Nov 2026</time></span>
+                <span class="xc__title">Selangor Challenge</span>
+                <span class="xc__go">View moments <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </span>
+            </button>
+            <div class="xc__detail" hidden>
+              <p class="xc__d-kind">Competition · 4th place · Team of four · Nov 2026</p>
+              <h3 class="xc__d-title">Selangor Advanced Skills Challenge</h3>
+              <p class="xc__d-org">STDC Apple Competition, Selangor Education Summit 2026</p>
+              <p class="xc__d-text">Timed app-building challenge in Swift and Xcode: the team worked from a live brief and demonstrated the working app to the judges.</p>
+            </div>
+          </li>
+          <li class="xc__item reveal">
+            <button class="xc__card" type="button" aria-haspopup="dialog" data-photos="[[&quot;assets/img/experience/hackspire/01.jpg&quot;, 1600, 1200, &quot;Team on stage at Hackspire Lumina&quot;], [&quot;assets/img/experience/hackspire/02.jpg&quot;, 1600, 636, &quot;Online bootcamp session on Malaysian product ideas&quot;], [&quot;assets/img/experience/hackspire/03.jpg&quot;, 1600, 1067, &quot;Team coding at the UNITEN venue&quot;], [&quot;assets/img/experience/hackspire/04.jpg&quot;, 1600, 655, &quot;Online bootcamp session on data cleaning in a spreadsheet&quot;], [&quot;assets/img/experience/hackspire/05.jpg&quot;, 1200, 1600, &quot;Speaker on stage at the Hackspire Lumina physical bootcamp&quot;], [&quot;assets/img/experience/hackspire/06.jpg&quot;, 1600, 625, &quot;Online bootcamp session working in a Python notebook&quot;], [&quot;assets/img/experience/hackspire/07.jpg&quot;, 1600, 1067, &quot;Group photo of Hackspire Lumina participants&quot;]]">
+              <img src="assets/img/experience/hackspire/05.jpg" alt="" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="xc__num">03</span>
+              <span class="xc__count" aria-label="7 photos"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="8.5" cy="9.5" r="1.6"/><path d="m21 16-5-5-9 9"/></svg><span aria-hidden="true">7</span></span>
+              <span class="xc__in">
+                <span class="xc__kind">Hackathon<time>Oct 2026</time></span>
+                <span class="xc__title">Hackspire Lumina</span>
+                <span class="xc__go">View moments <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </span>
+            </button>
+            <div class="xc__detail" hidden>
+              <p class="xc__d-kind">Bootcamp · Hackathon · Oct 2026</p>
+              <h3 class="xc__d-title">Hackspire Lumina</h3>
+              <p class="xc__d-org">Online bootcamp + 72-hour physical bootcamp, UNITEN</p>
+              <p class="xc__d-text">Online sessions on data cleaning and Python, followed by a 72-hour data-driven development bootcamp where our team built and pitched HargaIkan.</p>
+            </div>
+          </li>
+          <li class="xc__item reveal">
+            <button class="xc__card" type="button" aria-haspopup="dialog" data-photos="[[&quot;assets/img/experience/huawei/01.jpg&quot;, 800, 1066, &quot;Talk on ICT talent for national development at Huawei&quot;], [&quot;assets/img/experience/huawei/02.jpg&quot;, 800, 1066, &quot;Huawei visitor passes held together by the group&quot;], [&quot;assets/img/experience/huawei/03.jpg&quot;, 1080, 810, &quot;Group selfie in the summit hall&quot;], [&quot;assets/img/experience/huawei/04.jpg&quot;, 1080, 810, &quot;Seated with classmates before the session&quot;], [&quot;assets/img/experience/huawei/05.jpg&quot;, 800, 1066, &quot;Group selfie with classmates outdoors&quot;]]">
+              <img src="assets/img/experience/huawei/02.jpg" alt="" width="800" height="1066" loading="lazy" decoding="async">
+              <span class="xc__num">04</span>
+              <span class="xc__count" aria-label="5 photos"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="8.5" cy="9.5" r="1.6"/><path d="m21 16-5-5-9 9"/></svg><span aria-hidden="true">5</span></span>
+              <span class="xc__in">
+                <span class="xc__kind">Industrial visit<time>May 2026</time></span>
+                <span class="xc__title">Huawei Summit</span>
+                <span class="xc__go">View moments <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </span>
+            </button>
+            <div class="xc__detail" hidden>
+              <p class="xc__d-kind">Industrial visit · May 2026</p>
+              <h3 class="xc__d-title">Future Tech Innovators Summit</h3>
+              <p class="xc__d-org">Huawei</p>
+              <p class="xc__d-text">Industrial visit to Huawei for the Future Tech Innovators Summit. Learned what Huawei supplies as a technology provider, the value it brings to businesses and communities, and how its company programmes grow talent. The visit included Huawei’s innovation gallery, where we interacted with prototypes on large touch displays and physical models of IoT and other solutions.</p>
+            </div>
+          </li>
+          <li class="xc__item reveal">
+            <button class="xc__card" type="button" aria-haspopup="dialog" data-photos="[[&quot;assets/img/experience/topcoders/01.jpg&quot;, 1200, 1600, &quot;Standing beside the Top Coders Malaysia 2024 banner&quot;]]">
+              <img src="assets/img/experience/topcoders/01.jpg" alt="" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="xc__num">05</span>
+              <span class="xc__count" aria-label="1 photo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="8.5" cy="9.5" r="1.6"/><path d="m21 16-5-5-9 9"/></svg><span aria-hidden="true">1</span></span>
+              <span class="xc__in">
+                <span class="xc__kind">Competition<time>2024</time></span>
+                <span class="xc__title">Top Coders</span>
+                <span class="xc__go">View moments <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </span>
+            </button>
+            <div class="xc__detail" hidden>
+              <p class="xc__d-kind">Competition · National level · 2024</p>
+              <h3 class="xc__d-title">Top Coders Malaysia</h3>
+              <p class="xc__d-org">Data Science Association</p>
+              <p class="xc__d-text">National-level coding challenge organised by the Data Science Association. Received a certificate of participation.</p>
+            </div>
+          </li>
+          <li class="xc__item reveal">
+            <button class="xc__card" type="button" aria-haspopup="dialog" data-photos="[[&quot;assets/img/experience/lentera/01.jpg&quot;, 900, 1600, &quot;On stage at the Lentera Batik showcase&quot;], [&quot;assets/img/experience/lentera/02.jpg&quot;, 1600, 900, &quot;Performers and guests on stage at Lentera Batik&quot;], [&quot;assets/img/experience/lentera/03.jpg&quot;, 1600, 900, &quot;Audience at the Lentera Batik event&quot;], [&quot;assets/img/experience/lentera/04.jpg&quot;, 1600, 900, &quot;Group photo in batik on stage&quot;]]">
+              <img src="assets/img/experience/lentera/01.jpg" alt="" width="900" height="1600" loading="lazy" decoding="async">
+              <span class="xc__num">06</span>
+              <span class="xc__count" aria-label="4 photos"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="8.5" cy="9.5" r="1.6"/><path d="m21 16-5-5-9 9"/></svg><span aria-hidden="true">4</span></span>
+              <span class="xc__in">
+                <span class="xc__kind">University event<time>Jun 2026</time></span>
+                <span class="xc__title">Lentera Batik</span>
+                <span class="xc__go">View moments <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </span>
+            </button>
+            <div class="xc__detail" hidden>
+              <p class="xc__d-kind">University event · Jun 2026</p>
+              <h3 class="xc__d-title">Lentera Batik</h3>
+              <p class="xc__d-org">Universiti Pendidikan Sultan Idris (UPSI)</p>
+              <p class="xc__d-text">Took part in Lentera Batik, a UPSI batik showcase held on the university’s main stage.</p>
+            </div>
+          </li>
+      </ul>
+
+      <dialog class="xg" id="xp-gallery" aria-labelledby="xg-title">
+        <button class="xg__close" type="button" aria-label="Close gallery"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+        <div class="xg__media">
+          <div class="xg__stage">
+            <img class="xg__img" alt="" draggable="false">
+            <button class="xg__nav xg__nav--prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+            <button class="xg__nav xg__nav--next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+          </div>
+          <div class="xg__strip" role="group" aria-label="All photos"></div>
+        </div>
+        <div class="xg__info">
+          <p class="xg__count" aria-live="polite"></p>
+          <p class="xg__kind"></p>
+          <h3 class="xg__title" id="xg-title"></h3>
+          <p class="xg__org"></p>
+          <p class="xg__text"></p>
+        </div>
+      </dialog>
+    </section>
+
+    <!-- ============ SKILLS & CERTS ============ -->
+    <section class="section container" id="skills" aria-labelledby="skills-title">
+      <header class="section__head reveal">
+        <h2 class="section__title" id="skills-title">Skills <span class="outline">&amp; Certs</span></h2>
+      </header>
+
+      <div class="skills">
+        <div class="skill-group reveal">
+          <h3>Data Science &amp; Machine Learning</h3>
+          <ul class="tags tags--lg"><li>Scikit-learn</li><li>TensorFlow</li><li>Pandas</li><li>NumPy</li><li>Random Forest</li><li>Sentiment Analysis</li><li>TF-IDF</li><li>Power BI</li><li>Google Colab</li><li>Kaggle</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Programming Languages</h3>
+          <ul class="tags tags--lg"><li>Swift</li><li>Java</li><li>Python</li><li>C++</li><li>Dart</li><li>PHP</li><li>SQL</li><li>JavaScript</li><li>HTML/CSS</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Frameworks &amp; Libraries</h3>
+          <ul class="tags tags--lg"><li>Flutter</li><li>React</li><li>Laravel</li><li>Tailwind CSS</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Databases &amp; Cloud</h3>
+          <ul class="tags tags--lg"><li>MySQL</li><li>Firebase</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Developer &amp; Design Tools</h3>
+          <ul class="tags tags--lg"><li>Git</li><li>GitHub</li><li>VS Code</li><li>Xcode</li><li>Figma</li><li>Apple Freeform</li><li>Reality Composer</li><li>Keynote</li><li>Antigravity</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Strengths</h3>
+          <ul class="tags tags--lg"><li>UI wireframing</li><li>Prototyping</li></ul>
+        </div>
+      </div>
+
+      <ul class="certs reveal" aria-label="Certifications">
+        <li>
+          <a class="cert" href="#viewer" role="button" data-src="assets/docs/certs/swift-associate.jpg?v=1" data-viewer="image" data-title="App Development with Swift: Associate" aria-label="View certificate: App Development with Swift: Associate">
+          <span class="cert__badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/></svg>
+          </span>
+          <div>
+            <strong>App Development with Swift: Associate</strong>
+            <span>Apple · Certiport · August 2026</span>
+          </div>
+            <svg class="cert__go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="cert" href="#viewer" role="button" data-src="assets/docs/certs/digitex-silver.jpg?v=1" data-viewer="image" data-title="Silver Award: DIGITEX 2026" aria-label="View certificate: Silver Award: DIGITEX 2026">
+          <span class="cert__badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/></svg>
+          </span>
+          <div>
+            <strong>Silver Award: DIGITEX 2026</strong>
+            <span>Universiti Teknologi Malaysia · KebunKite · June 2026</span>
+          </div>
+            <svg class="cert__go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ ACHIEVEMENTS ============ -->
+    <section class="section section--dark" id="achievements" aria-labelledby="achievements-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <h2 class="section__title" id="achievements-title">Achievements <span class="outline">&amp; Events</span></h2>
+        </header>
+
+        <div class="gallery">
+          <figure class="shot shot--wide reveal">
+            <img src="assets/img/digitex-kebunkita.jpg" alt="Holding the DIGITEX silver medal with teammates at Universiti Teknologi Malaysia" width="1600" height="1067" loading="lazy">
+            <figcaption>
+              <span class="shot__year">Jun 2026</span>
+              <strong>Silver Medal · DIGITEX, UTM</strong>
+              <span>Digital Innovation &amp; Technology Exhibition, awarded for KebunKita.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot reveal">
+            <img src="assets/img/swift-certificate.jpg" alt="Holding an iPad showing the App Development with Swift Associate certificate" width="900" height="1600" loading="lazy">
+            <figcaption>
+              <span class="shot__year">Aug 2026</span>
+              <strong>App Development with Swift: Associate</strong>
+              <span>Apple certification via Certiport, STDCx Apple Consultants Network.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot reveal">
+            <img src="assets/img/selangor-advanced-skills.jpg" alt="Team of four at the Kerajaan Negeri Selangor booth" width="1600" height="1200" loading="lazy">
+            <figcaption>
+              <span class="shot__year">Nov 2026</span>
+              <strong>Selangor Advanced Skills</strong>
+              <span>Placed 4th in a team app-building challenge at the Selangor Education Summit 2026.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT / STATS ============ -->
+    <section class="section container" id="about" aria-labelledby="about-title">
+      <header class="section__head reveal">
+        <h2 class="section__title" id="about-title">About <span class="outline">Me</span></h2>
+      </header>
+      <div class="ab reveal">
+        <figure class="ab__photo">
+          <img src="assets/img/about/portrait.jpg" alt="Amirul Haziq standing under the STDC and Apple Consultants Network Training Centre sign" width="800" height="1000" loading="lazy" decoding="async">
+          <figcaption>STDC × Apple Consultants Network · Swift Bootcamp, Jul 2026</figcaption>
+        </figure>
+        <div class="ab__body">
+          <p class="about__text">
+            A final-year Software Engineering student at UPSI who combines full-stack web development with applied data science to build <em>practical, data-driven solutions</em>.
+          </p>
+          <ol class="ab__list">
+            <li class="ab__item">
+              <h3 class="ab__label"><span>01</span> Story</h3>
+              <p>I began my studies in a Foundation in Law at UiTM Dengkil. The work centred on reading long case documents, and it left little room for the creative side I wanted to develop. Moving into software engineering gave me that room: the freedom to design and build whatever I can imagine. My degree has focused primarily on full-stack web development, from database design to user interfaces. Elective courses in artificial intelligence and data science, together with related project work, developed my interest in analysing data and building predictive models that support decision-making. I now intend to pursue this field professionally.</p>
+            </li>
+            <li class="ab__item">
+              <h3 class="ab__label"><span>02</span> What I Build</h3>
+              <p>My core experience is in full-stack web development, including BarberDesk, a booking system built with Laravel, PHP and MySQL. In data science, I trained the Random Forest model behind HargaIkan’s fish price checks and helped build Power BI dashboards that present sentiment and key themes from student feedback. I am further developing my skills in Python, Pandas, Scikit-learn and TensorFlow, and I draw on my web development background to deliver models and data through usable applications.</p>
+            </li>
+            <li class="ab__item">
+              <h3 class="ab__label"><span>03</span> How I Work</h3>
+              <p>In team projects I connect the technical work to the story. On HargaIkan I trained the model and designed the presentation; on other projects I map the app flow, sketch wireframes and produce the demo videos. I care about making results clear to the people who will use them and to the people who will judge them.</p>
+            </li>
+            <li class="ab__item">
+              <h3 class="ab__label"><span>04</span> Beyond Code</h3>
+              <p>Outside of software, I'm exploring fashion modelling and content creation.</p>
+            </li>
+          </ol>
+          <p class="ab__note">Open to an internship · 15 Feb – 30 Jul 2027</p>
+        </div>
+      </div>
+      <dl class="stats reveal">
+        <div><dt>CGPA · Dean's List</dt><dd>3.64</dd></div>
+        <div><dt>Silver medal · DIGITEX 2026</dt><dd>01</dd></div>
+        <div><dt>Events &amp; competitions</dt><dd>05</dd></div>
+        <div><dt>Projects shipped</dt><dd>03</dd></div>
+      </dl>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section container" id="education" aria-labelledby="edu-title">
+      <header class="section__head reveal">
+        <h2 class="section__title" id="edu-title">Education <span class="outline">Background</span></h2>
+      </header>
+
+      <ol class="timeline">
+        <li class="reveal">
+          <p class="timeline__date">Final year · Now</p>
+          <div>
+            <h3>Bachelor of Software Engineering</h3>
+            <p class="timeline__org">Universiti Pendidikan Sultan Idris (UPSI)</p>
+            <p>CGPA 3.64 · Dean’s List.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <p class="timeline__date">Pre-university</p>
+          <div>
+            <h3>Foundation in Law</h3>
+            <p class="timeline__org">UiTM Dengkil</p>
+            <p>Pre-university foundation programme before switching to software engineering.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact__inner reveal">
+        <p class="eyebrow">Open to data science, data analytics &amp; ML internships · 15 Feb – 30 Jul 2027</p>
+        <h2 class="contact__title" id="contact-title">
+          <span class="outline">Let's build</span><br>something.
+        </h2>
+        <a href="mailto:mijique13@gmail.com" class="contact__email">mijique13@gmail.com</a>
+        <div class="contact__actions">
+          <a href="mailto:mijique13@gmail.com" class="btn btn--accent">
+            Send an email
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/amirul-haziq123/" class="btn btn--ghost" target="_blank" rel="noopener">Connect on LinkedIn</a>
+          <a href="#viewer" role="button" class="btn btn--ghost" data-src="assets/docs/resume/resume.pdf?v=2" data-viewer="pdf" data-title="Amirul Haziq: Resume">View resume</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year">2026</span> Amirul Haziq · Malaysia</p>
+      <a href="#top" class="link-arrow">Back to top
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- In-page viewer for project PDFs and posters -->
+  <dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer__bar">
+      <p class="viewer__title" id="viewer-title">Document</p>
+      <p class="viewer__pages" aria-live="polite"></p>
+      <div class="viewer__pager" hidden>
+        <label class="viewer__pager-label" for="viewer-page">Page</label>
+        <input class="viewer__page" id="viewer-page" type="text" inputmode="numeric" autocomplete="off" enterkeyhint="go" aria-describedby="viewer-total">
+        <span class="viewer__total" id="viewer-total"></span>
+      </div>
+      <button class="viewer__action viewer__grid-toggle" type="button" aria-expanded="false" aria-controls="viewer-grid" aria-label="Show all pages" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg><span>All pages</span>
+      </button>
+      <button class="viewer__close" type="button" aria-label="Close viewer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="viewer__stage">
+      <div class="viewer__status" role="status">Loading…</div>
+      <canvas class="viewer__canvas" hidden></canvas>
+      <img class="viewer__img" alt="" draggable="false" hidden>
+      <button class="viewer__nav viewer__nav--prev" type="button" aria-label="Previous page" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+      </button>
+      <button class="viewer__nav viewer__nav--next" type="button" aria-label="Next page" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+      </button>
+      <div class="viewer__grid" id="viewer-grid" role="group" aria-label="All pages" hidden></div>
+    </div>
+  </dialog>
+
+  <script src="assets/js/main.js?v=31" defer></script>
+</body>
+</html>

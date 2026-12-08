@@ -416,6 +416,12 @@ sup { font-size: .68em; color: var(--c-muted); font-weight: 400; vertical-align:
   transition: color var(--dur-fast);
 }
 .contact__email:hover { color: #e9b8bf; }
+/* email and phone side by side; they stack when the row runs out of room */
+.contact__reach {
+  display: flex; flex-wrap: wrap; align-items: baseline;
+  gap: var(--s-3) var(--s-6); margin-bottom: var(--s-7);
+}
+.contact__reach .contact__email { margin-bottom: 0; }
 .contact__actions { display: flex; flex-wrap: wrap; gap: var(--s-3); }
 
 /* ---------- footer ---------- */

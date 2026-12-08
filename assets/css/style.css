@@ -1001,6 +1001,9 @@ sup { font-size: .68em; color: var(--c-muted); font-weight: 400; vertical-align:
    (kept while a project is open too, so nothing shifts sideways) */
 .pj-list.is-capped .pj__trigger { padding-right: 24px; }
 @media (max-width: 720px) { .pj-list.is-capped .pj__trigger { padding-right: 16px; } }
+/* desktop, section not docked yet: the wheel scrolls the page, not the list
+   (the gutter stays so nothing shifts when the list unlocks) */
+.pj-list.is-capped.is-parked:not(.is-expanded) { overflow-y: hidden; scrollbar-gutter: stable; }
 /* a project is open: show the whole list, no inner scrollbar */
 .pj-list.is-capped.is-expanded { max-height: none; overflow: visible; }
 .pj-list.is-capped::-webkit-scrollbar { width: 6px; }

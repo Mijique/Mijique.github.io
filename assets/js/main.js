@@ -79,6 +79,21 @@
     fitList();
     pjList.addEventListener('scroll', markMore, { passive: true });
     window.addEventListener('resize', fitList);
+    // Desktop: the list only takes the wheel once the Projects section has
+    // docked under the nav. Until then the wheel keeps scrolling the page.
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      const section = pjList.closest('section');
+      let tick = 0;
+      const park = () => {
+        tick = 0;
+        const dock = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+        pjList.classList.toggle('is-parked', section.getBoundingClientRect().top > dock + 32);
+      };
+      const queue = () => { if (!tick) tick = requestAnimationFrame(park); };
+      window.addEventListener('scroll', queue, { passive: true });
+      window.addEventListener('resize', queue);
+      park();
+    }
   }
   // jump a slider back to slide 1 (only when it is rendered; hidden ones wait for their tab)
   const rewind = (track) => {

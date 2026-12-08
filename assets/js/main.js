@@ -601,6 +601,25 @@
     portrait.addEventListener('pointercancel', () => portrait.classList.remove('is-spot'));
   }
 
+  // Achievements on touch screens (no hover): a photo turns colour while it
+  // crosses the middle of the screen, then fades back to grey as it scrolls past
+  const shots = [...document.querySelectorAll('.shot')];
+  if (shots.length && window.matchMedia('(hover: none)').matches) {
+    let tick = 0;
+    const light = () => {
+      tick = 0;
+      const mid = window.innerHeight / 2;
+      shots.forEach((s) => {
+        const r = s.getBoundingClientRect();
+        s.classList.toggle('is-lit', r.top <= mid && r.bottom >= mid);
+      });
+    };
+    const queue = () => { if (!tick) tick = requestAnimationFrame(light); };
+    window.addEventListener('scroll', queue, { passive: true });
+    window.addEventListener('resize', queue);
+    light();
+  }
+
   // Scroll reveal
   const items = document.querySelectorAll('.reveal');
   if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {

@@ -79,27 +79,6 @@
     fitList();
     pjList.addEventListener('scroll', markMore, { passive: true });
     window.addEventListener('resize', fitList);
-
-    // The list only takes the scroll wheel / swipe after it is clicked or tapped,
-    // so scrolling the page past it never gets caught inside the list.
-    const hint = document.querySelector('.pj-more');
-    const hintText = hint && [...hint.childNodes].find((n) => n.nodeType === Node.TEXT_NODE && n.textContent.trim());
-    const touch = window.matchMedia('(hover: none)').matches;
-    const setActive = (on) => {
-      if (pjList.classList.contains('is-active') === on) return;
-      pjList.classList.toggle('is-active', on);
-      if (hintText) {
-        hintText.textContent = on ? 'Scroll for more projects '
-          : `${touch ? 'Tap' : 'Click'} here to scroll more projects `;
-      }
-    };
-    setActive(true); setActive(false); // set the starting hint text
-    const pjSection = pjList.closest('section') || pjList;
-    pjList.addEventListener('focusin', () => setActive(true));
-    document.addEventListener('pointerdown', (e) => setActive(pjSection.contains(e.target)));
-    pjList.addEventListener('focusout', (e) => { if (!pjList.contains(e.relatedTarget)) setActive(false); });
-    hint?.addEventListener('click', () => { setActive(true); pjList.scrollBy({ top: pjList.clientHeight * 0.6, behavior: 'smooth' }); });
-    new IntersectionObserver(([en]) => { if (!en.isIntersecting) setActive(false); }).observe(pjList);
   }
   // jump a slider back to slide 1 (only when it is rendered; hidden ones wait for their tab)
   const rewind = (track) => {

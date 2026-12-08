@@ -982,9 +982,6 @@ sup { font-size: .68em; color: var(--c-muted); font-weight: 400; vertical-align:
   overflow-y: auto; overscroll-behavior-y: auto;
   scrollbar-width: thin; scrollbar-color: var(--c-accent) transparent;
 }
-/* until the list is clicked/tapped, wheel and swipe scroll the page, not the list */
-.pj-list.is-capped:not(.is-active):not(.is-expanded) { overflow-y: hidden; scrollbar-gutter: stable; }
-.pj-list.is-capped:not(.is-active) + .pj-more { cursor: pointer; }
 /* breathing room between the scrollbar and the dropdown buttons
    (kept while a project is open too, so nothing shifts sideways) */
 .pj-list.is-capped .pj__trigger { padding-right: 24px; }

@@ -108,12 +108,59 @@
     panel.querySelectorAll('.slider__track').forEach(rewind);
   };
   let pin = 0, recap = 0;
+  // where the page and the 5-row list were scrolled before a project opened,
+  // so closing it brings the visitor back to that same view
+  let saved = null;
+  const reduceMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // smooth page scroll that the visitor can interrupt with the wheel or a touch
+  const glideTo = (target) => {
+    const startY = window.scrollY;
+    const maxY = document.documentElement.scrollHeight - window.innerHeight;
+    const dist = Math.max(0, Math.min(target, maxY)) - startY;
+    if (Math.abs(dist) < 2) return;
+    if (reduceMotion()) { jump(startY + dist); return; }
+    const dur = Math.min(900, Math.max(450, Math.abs(dist) * 0.9));
+    const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+    const stop = () => cancelAnimationFrame(pin);
+    window.addEventListener('wheel', stop, { once: true, passive: true });
+    window.addEventListener('touchstart', stop, { once: true, passive: true });
+    const t0 = performance.now();
+    const glide = (now) => {
+      const t = Math.min(1, (now - t0) / dur);
+      jump(startY + dist * ease(t));
+      if (t < 1) pin = requestAnimationFrame(glide);
+      else {
+        window.removeEventListener('wheel', stop);
+        window.removeEventListener('touchstart', stop);
+      }
+    };
+    pin = requestAnimationFrame(glide);
+  };
   pjTriggers.forEach((btn) => {
     btn.addEventListener('click', () => {
       const open = btn.getAttribute('aria-expanded') !== 'true';
       const row = btn.closest('.pj');
       cancelAnimationFrame(pin);
       clearTimeout(recap);
+
+      if (!open && capped) {
+        // Go back to the 5-row list at once (the card folds away inside it),
+        // with the list scrolled as it was, then glide the page back to the
+        // view from before the project opened: the fade and the
+        // "Scroll for more projects" hint come back together with the list.
+        setProject(btn, false);
+        const back = saved;
+        saved = null;
+        steady(row, () => {
+          fitList();
+          const headH = row.querySelector('.pj__heading').offsetHeight;
+          pjList.scrollTop = back ? back.listTop
+            : Math.max(0, row.offsetTop + headH - pjList.clientHeight);
+          markMore();
+        });
+        if (back) glideTo(back.pageY);
+        return;
+      }
 
       if (!open) {
         setProject(btn, false);
@@ -140,6 +187,9 @@
       // Projects above close in one step and the list drops its inner scroll,
       // while the page shifts so the tapped row does not move on screen.
       // Then a single smooth scroll takes over.
+      if (capped && !pjList.classList.contains('is-expanded')) {
+        saved = { pageY: window.scrollY, listTop: pjList.scrollTop };
+      }
       const frozen = [];
       steady(row, () => {
         pjTriggers.forEach((other) => {
@@ -158,27 +208,7 @@
 
       // Glide the page so the opened project sits just under the sticky nav.
       const offset = (parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--nav-h')) || 76) + 16;
-      const startY = window.scrollY;
-      const endY = Math.max(0, startY + row.getBoundingClientRect().top - offset);
-      const dist = endY - startY;
-      if (Math.abs(dist) < 2) return;
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { jump(endY); return; }
-      const dur = Math.min(900, Math.max(450, Math.abs(dist) * 0.9));
-      const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
-      const stop = () => cancelAnimationFrame(pin);
-      window.addEventListener('wheel', stop, { once: true, passive: true });
-      window.addEventListener('touchstart', stop, { once: true, passive: true });
-      const t0 = performance.now();
-      const glide = (now) => {
-        const t = Math.min(1, (now - t0) / dur);
-        jump(startY + dist * ease(t));
-        if (t < 1) pin = requestAnimationFrame(glide);
-        else {
-          window.removeEventListener('wheel', stop);
-          window.removeEventListener('touchstart', stop);
-        }
-      };
-      pin = requestAnimationFrame(glide);
+      glideTo(window.scrollY + row.getBoundingClientRect().top - offset);
     });
   });
 

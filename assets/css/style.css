@@ -994,6 +994,7 @@ sup { font-size: .68em; color: var(--c-muted); font-weight: 400; vertical-align:
   position: relative;
   max-height: var(--pj-max, none);
   overflow-y: auto; overscroll-behavior-y: auto;
+  overflow-anchor: none; /* a card folding inside must not shift the list's scroll */
   scrollbar-width: thin; scrollbar-color: var(--c-accent) transparent;
 }
 /* breathing room between the scrollbar and the dropdown buttons

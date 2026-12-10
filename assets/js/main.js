@@ -396,6 +396,7 @@
     const canvas = viewer.querySelector('.viewer__canvas');
     const img = viewer.querySelector('.viewer__img');
     const stage = viewer.querySelector('.viewer__stage');
+    const scroller = viewer.querySelector('.viewer__scroll');
     const prevBtn = viewer.querySelector('.viewer__nav--prev');
     const nextBtn = viewer.querySelector('.viewer__nav--next');
     const pager = viewer.querySelector('.viewer__pager');
@@ -403,6 +404,10 @@
     const totalEl = viewer.querySelector('.viewer__total');
     const gridBtn = viewer.querySelector('.viewer__grid-toggle');
     const grid = viewer.querySelector('.viewer__grid');
+    const dlLink = viewer.querySelector('.viewer__download');
+    // render with headroom over the screen's pixel density (2x–3x) so pages stay
+    // sharp on high-density screens and when pinch-zoomed on a phone
+    const sharpness = () => Math.min(Math.max((window.devicePixelRatio || 1) * 1.5, 2), 3);
     let pdf = null, page = 1, token = 0, renderTask = null, opener = null;
     let pdfjsReady = null;
 
@@ -438,11 +443,17 @@
       const p = await pdf.getPage(page);
       if (my !== token) return;
       const base = p.getViewport({ scale: 1 });
+      // Portrait pages (reports, resume) fit the width so the text is readable
+      // and the page scrolls; landscape pages (slides, posters) fit whole.
+      const tall = base.height > base.width;
+      scroller.classList.toggle('is-tall', tall); // set first: it reserves the scrollbar
       const pad = window.innerWidth <= 560 ? 24 : 144;
-      const availW = stage.clientWidth - pad;
-      const availH = stage.clientHeight - (window.innerWidth <= 560 ? 100 : 40);
-      const fit = Math.max(0.1, Math.min(availW / base.width, availH / base.height));
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const availW = scroller.clientWidth - pad;
+      const availH = scroller.clientHeight - (window.innerWidth <= 560 ? 100 : 40);
+      const fit = Math.max(0.1, tall
+        ? Math.min(availW, 760) / base.width
+        : Math.min(availW / base.width, availH / base.height));
+      const dpr = sharpness();
       const vp = p.getViewport({ scale: fit * dpr });
       canvas.width = Math.floor(vp.width);
       canvas.height = Math.floor(vp.height);
@@ -460,7 +471,7 @@
     const goTo = (n) => {
       if (!pdf) return;
       n = Math.max(1, Math.min(pdf.numPages, Math.round(n) || page));
-      if (n !== page) { page = n; renderPage(); } else setNav(pdf.numPages > 1);
+      if (n !== page) { page = n; scroller.scrollTop = 0; renderPage(); } else setNav(pdf.numPages > 1);
     };
     const go = (d) => { if (pdf) goTo(page + d); };
 
@@ -476,7 +487,7 @@
         if (doc === pdf) {
           const p = await doc.getPage(n);
           const w = cv.parentElement.clientWidth || 140;
-          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          const dpr = sharpness();
           const vp = p.getViewport({ scale: (w * dpr) / p.getViewport({ scale: 1 }).width });
           cv.width = Math.floor(vp.width); cv.height = Math.floor(vp.height);
           await p.render({ canvasContext: cv.getContext('2d'), viewport: vp }).promise;
@@ -551,8 +562,12 @@
       if (e.key === 'Escape') { e.preventDefault(); pageInput.value = page; pageInput.blur(); }
     });
 
-    const open = async (url, title, kind) => {
+    const open = async (url, title, kind, download) => {
       token++; renderTask?.cancel(); resetGrid(); pdf?.destroy(); pdf = null; page = 1;
+      scroller.scrollTop = 0;
+      // only files marked data-download (the resume) can be saved; the rest stay view-only
+      dlLink.hidden = !download;
+      if (download) { dlLink.href = url; dlLink.setAttribute('download', download); } else dlLink.removeAttribute('download');
       titleEl.textContent = title;
       pagesEl.textContent = '';
       canvas.hidden = true; img.hidden = true; img.removeAttribute('src');
@@ -621,7 +636,7 @@
         if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return; // let "open in new tab" work
         e.preventDefault();
         opener = a;
-        open(a.dataset.src || a.getAttribute('href'), a.dataset.title || a.textContent.trim(), a.dataset.viewer);
+        open(a.dataset.src || a.getAttribute('href'), a.dataset.title || a.textContent.trim(), a.dataset.viewer, a.dataset.download);
       });
     });
   }
